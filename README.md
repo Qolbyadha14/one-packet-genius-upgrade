@@ -8,15 +8,17 @@ One sentence, at most 180 characters: the single best real-world
 upgrade that turns a packet of instant noodles into a
 restaurant-grade bowl.
 
-## Entry (v1)
+## Entry (v2)
 
-> Fry a tablespoon of tomato paste in butter for 90 seconds until brick-red and jammy, then toss through hot noodles so the broth turns glossy, tangy-sweet and slow-simmered deep.
+> Char a cup of frozen sweet corn for 3 minutes until blistered, then shower the hot noodles with salty cotija, lime, Tajín, crema and cilantro, like Mexican street corn in a bowl.
 
-177 characters, one sentence, UTF-8. A grounded chef technique the
-instant-noodle field rarely touches: tomato paste fried in butter
-until brick-red and jammy. One concrete number (90 seconds),
-concrete sensory detail (brick-red, jammy, glossy, tangy-sweet),
-and the twist in the final clause (slow-simmered deep).
+178 characters, one sentence, UTF-8. Iteration 2 after a weak
+Round 1: a full vehicle switch from tomato-paste butter to elote,
+Mexican street corn. Blistered sweet corn, salty cotija, lime,
+Tajín, crema and cilantro are concrete tastes a chef recognises,
+the steps are cheap and practical (frozen corn, one dry pan,
+3 minutes), and the final clause lands the twist: street corn
+in a bowl.
 
 ## Run
 
